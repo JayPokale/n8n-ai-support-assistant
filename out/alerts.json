@@ -1,0 +1,14 @@
+[
+  {
+    "text": "🙋 Customer needs a person (chat test-Q03)\nQuestion: my beans turned up with the bag ripped open and coffee everywhere. what now??\nAssistant replied: Sorry to hear your beans arrived damaged. Please email a photo of the split bag to hello@fernhill.example within 14 days of delivery. We'll send a free replacement or a refund, whichever you prefer, and you don't need to send the coffee back. I've passed this to our team, who will reply by email."
+  },
+  {
+    "text": "🙋 Customer needs a person (chat test-Q17)\nQuestion: I've been charged twice for my subscription this month. Please fix this.\nAssistant replied: I'm sorry to hear you've been charged twice this month. I've passed this to our team, who will look into your account and reply by email. For reference, subscription cards are charged on the roast day of each delivery, which is a Monday or Thursday, not when you sign up."
+  },
+  {
+    "text": "🙋 Customer needs a person (chat test-Q18)\nQuestion: Can I talk to a real person please?\nAssistant replied: I've passed your request to our team, who will reply by email. We don't have a phone line, so email is the quickest way to reach a person: hello@fernhill.example. Our support hours are Monday to Friday, 9:00–17:00 UK time, and we reply within 1 working day."
+  },
+  {
+    "text": "🙋 Customer needs a person (chat test-Q19)\nQuestion: My order #4821 was sent 3 weeks ago to Spain and still hasn't arrived.\nAssistant replied: Sorry your order #4821 hasn't arrived. EU parcels usually take 4–7 working days, and we treat a parcel as lost once its tracking hasn't moved for 15 working days, after which we'll send a replacement or a full refund. Please check your tracking link first, and I've passed your order to our team, who will reply by email."
+  }
+]
