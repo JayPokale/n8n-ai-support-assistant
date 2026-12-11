@@ -143,6 +143,7 @@ It loads the 11 articles, asks the 21 questions, checks every answer, records th
 - With the AI service completely down, the fallback reply takes about 2 minutes, because each step retries before giving up. A status check that switches to the fallback straight away is a small addition.
 - The assistant can't see orders or accounts. It passes those questions to a person instead of guessing.
 - The chat is public, like any website chat. Rate-limit it in production, and keep the log table in your own account: conversations can contain personal data.
+- The article-loading webhook (`kb-load`) has no authentication, because the test harness calls it. In production, add header auth to it (or load articles on a schedule instead), or anyone who finds the URL could replace your articles.
 
 ## Who built this
 
