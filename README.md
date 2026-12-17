@@ -147,4 +147,4 @@ It loads the 11 articles, asks the 21 questions, checks every answer, records th
 
 ## Who built this
 
-Jay Pokale. I build AI automations and data pipelines for small businesses (n8n, Make, Zapier, Python), at a fixed price, in your own accounts. Get in touch: [jaypokale.me/automation](https://jaypokale.me/automation)
+Jay Pokale. I build AI automations and data pipelines for small businesses (n8n, Make, Zapier, Python), at a fixed price, in your own accounts. Get in touch: [studio.jaypokale.me](https://studio.jaypokale.me)
